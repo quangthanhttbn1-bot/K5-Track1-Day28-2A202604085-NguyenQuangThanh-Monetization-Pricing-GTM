@@ -94,15 +94,15 @@ flowchart LR
 
 - Họ và tên: Nguyễn Quang Thành
 - Mã học viên: 2A202604085
-- Lớp: <!-- Điền -->
+- Lớp: K5 Track 1
 - Bài đã chọn: A · Trợ lý tư vấn buổi tối
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Link Google Sheet (quyền xem): Không dùng Google Sheets (làm bằng Excel, file `ngay-28/3-cost-price.xlsx`)
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ túi nhân sự (đang tốn 18.000.000 đ/tháng cho 2 tư vấn viên ca tối), theo hybrid: phí vận hành cộng 5.800 đ cho mỗi hội thoại trợ lý tự xong, không chuyển người.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có: chi phí 1.821 đ mỗi job hoàn thành, giá 5.800 đ, biên lãi gộp 68,6%, và còn đạt 60% khi containment chưa tụt dưới 54,9% (eval hiện tại 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp chủ trung tâm lúc 8h sáng thứ Hai trong phần mềm quản lý EduManager (partner-led, 1.200 trung tâm, biên sau chia 30% còn 55,2%), và họ tin vì trợ lý chỉ trả lời từ bảng học phí của trung tâm, sai thì trừ hóa đơn, dữ liệu không dùng huấn luyện.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: bạn cùng lớp
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có. Bạn ấy trả lời đúng cả 3 câu: bán trợ lý AI trả lời tin nhắn buổi tối cho trung tâm tiếng Anh, tính phí cố định cộng mỗi hội thoại AI tự xử lý; có lãi vì chi phí 1.821 đ, giá 5.800 đ, biên 68,6%; gặp khách trong EduManager, nơi chủ trung tâm thấy tin nhắn chưa trả lời. Có 3 chỗ phải đọc lại, ghi ở bảng dưới.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| "Hybrid, value metric" là gì? Phải đọc lại mới hiểu là phí cố định cộng phí theo việc AI xử lý | Viết rõ bằng số: hybrid = phí cố định hằng tháng 5.800.000 đ (đã gồm 1.000 hội thoại) + 5.800 đ cho mỗi hội thoại AI tự xử lý xong vượt mức đó; lý do viết bằng lời thường thay cho "attribution, autonomy" |
+| "Containment ≥ 54,9%" nghĩa là gì? | Đổi thành "tỷ lệ hội thoại AI tự xử lý xong (containment) phải ≥ 54,9% thì biên lãi gộp còn 60%" |
+| Ngân sách CAC 100 triệu và chi phí thật 25 triệu có tính trên cùng phạm vi không? | Ghi rõ cả hai là cho một trung tâm: 100.279.296 đ là lãi gộp 12 tháng của một trung tâm, 25.000.000 đ để chốt một trung tâm bằng người đi bán; giải thích "vùng chết" bằng lời trong ngoặc |
